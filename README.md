@@ -64,8 +64,10 @@ Node.js (CommonJS) controller designed to manage audio uploads, sequential GPU t
 | Variable | Required | Description | Example |
 | :--- | :---: | :--- | :--- |
 | `TRANSCRIPTION_MODE` | No | Defines the execution engine. Set to `'FastAPI'` to use the remote REST API; otherwise, runs the local Python script. | `FastAPI` or `Local` |
+| `HF_TOKEN` | If `Local` | **Hugging Face** access token inherited by `transcribe.py` via `process.env` to load `pyannote.audio` speaker diarization models. | `hf_aBcDeFgHiJkLmNoPqRsTuVwXyZ` |
 | `SPARK_WHISPER_URL` | If `FastAPI` | Full endpoint URL for the FastAPI transcription container. | `http://localhost:8000/transcribe` |
 | `SPARK_API_KEY` | If `FastAPI` | Authentication key sent via the `X-API-Key` header. | `sk-12345abcde...` |
+
 
 ### Internal Static Paths (Local Mode)
 * **Upload directory:** `./uploads`
@@ -359,8 +361,10 @@ Controlador en Node.js (CommonJS) diseñado para gestionar la subida, encolado s
 | Variable | Obligatoria | Descripción | Ejemplo |
 | :--- | :---: | :--- | :--- |
 | `TRANSCRIPTION_MODE` | No | Define el motor de ejecución. Si es `'FastAPI'`, usa el endpoint remoto; de lo contrario, ejecuta el script local en Python. | `FastAPI` o `Local` |
+| `HF_TOKEN` | Si `Local` | Token de acceso de **Hugging Face** heredado por `transcribe.py` (`process.env`) para ejecutar los modelos de diarización (`pyannote.audio`). | `hf_aBcDeFgHiJkLmNoPqRsTuVwXyZ` |
 | `SPARK_WHISPER_URL` | Si `FastAPI` | URL completa del endpoint de transcripción en el contenedor FastAPI. | `http://localhost:8000/transcribe` |
 | `SPARK_API_KEY` | Si `FastAPI` | Clave de autenticación enviada en la cabecera `X-API-Key`. | `sk-12345abcde...` |
+
 
 ### Rutas Estáticas Internas (Modo Local)
 * **Directorio temporal:** `./uploads`

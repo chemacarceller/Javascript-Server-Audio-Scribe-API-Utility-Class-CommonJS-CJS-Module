@@ -295,10 +295,13 @@ curl -X POST http://localhost:3000/api/audio/abort \
 
 
 
-==============================================================================================================
+
+===========================================================================================
 
 
 
+
+---
 # 🎙️ ApiAudioScribeController
 
 Controlador en Node.js (CommonJS) diseñado para gestionar la subida, encolado secuencial en GPU, transcripción con diarización de hablantes (WhisperX) y limpieza automática de archivos de audio.
